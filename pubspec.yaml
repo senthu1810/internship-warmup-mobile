@@ -1,0 +1,22 @@
+name: internship_warmup_mobile
+description: A simple Flutter app for internship warm-up task
+publish_to: 'none' # Remove this if publishing to pub.dev
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/me.jpg
